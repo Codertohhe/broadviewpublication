@@ -22,7 +22,7 @@ container.innerHTML = `
       </a>
 
       <a class="big-tab flipbook-tab" id="flipbookLink" href="https://broadviewpublications.com/websupport/assets/files/flipbooks/computer/computer_class_03/mobile/index.html" target="_blank" rel="noopener noreferrer" aria-label="Open Flip Book">
-        <lottie-player class="icon" src="./assets/book.json" background="transparent" speed="1" loop autoplay aria-hidden="true"></lottie-player>
+        <lottie-player class="icon" src="./assets/Book.json" background="transparent" speed="1" loop autoplay aria-hidden="true"></lottie-player>
         <span class="tab-label">Flip Book</span>
       </a>
     </div>
